@@ -1,0 +1,48 @@
+body {
+  text-align: center;
+}
+h1 {
+  font-size: 2em;
+  font-family: "Gill Sans";
+}
+
+.label1 {
+  font-size: 20px;
+  padding-left: 5px;
+}
+
+.guessNumber {
+  width: 50px;
+  height: 20px;
+}
+
+#hiddenNumber {
+  border: 2px solid;
+  border-radius: 10px;
+  display: inline-block;
+  font-size: 5em;
+  padding: 5px 20px;
+  background-color: #fffdd0;
+}
+
+button {
+  padding: 5px 10px;
+  margin: 5px;
+  font-size: 1em;
+  color: black;
+  background-color: #dddddd;
+  border: 2px solid;
+}
+
+#label {
+  font-size: 20px;
+  font-family: "Georgia";
+}
+#instructions {
+  position: fixed;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  color: #333;
+}
